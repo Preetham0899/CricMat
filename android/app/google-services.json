@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "369117992482",
+    "project_id": "crickmate-70bd7",
+    "storage_bucket": "crickmate-70bd7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:369117992482:android:48e5379dec758eb5c25c7b",
+        "android_client_info": {
+          "package_name": "com.crickmate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaGD0IU_bVY9C_xGJfN1_vA6yEHkrKR8w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

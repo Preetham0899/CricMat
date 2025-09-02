@@ -1,0 +1,141 @@
+[debug] [2025-07-30T12:57:05.009Z] ----------------------------------------------------------------------
+[debug] [2025-07-30T12:57:05.016Z] Command:       /usr/local/bin/node /usr/local/bin/firebase functions:shell
+[debug] [2025-07-30T12:57:05.016Z] CLI Version:   14.11.1
+[debug] [2025-07-30T12:57:05.016Z] Platform:      darwin
+[debug] [2025-07-30T12:57:05.016Z] Node Version:  v22.16.0
+[debug] [2025-07-30T12:57:05.017Z] Time:          Wed Jul 30 2025 08:57:05 GMT-0400 (Eastern Daylight Time)
+[debug] [2025-07-30T12:57:05.017Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-07-30T12:57:05.113Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-07-30T12:57:05.113Z] > authorizing via signed-in user (kaveripakupreetham@gmail.com)
+[debug] [2025-07-30T12:57:05.114Z] [iam] checking project crickmate-70bd7 for permissions ["firebase.projects.get"]
+[debug] [2025-07-30T12:57:05.114Z] Checked if tokens are valid: true, expires at: 1753881316434
+[debug] [2025-07-30T12:57:05.114Z] Checked if tokens are valid: true, expires at: 1753881316434
+[debug] [2025-07-30T12:57:05.115Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/crickmate-70bd7:testIamPermissions [none]
+[debug] [2025-07-30T12:57:05.115Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/crickmate-70bd7:testIamPermissions x-goog-quota-user=projects/crickmate-70bd7
+[debug] [2025-07-30T12:57:05.115Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/crickmate-70bd7:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-07-30T12:57:05.412Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/crickmate-70bd7:testIamPermissions 200
+[debug] [2025-07-30T12:57:05.412Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/crickmate-70bd7:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-07-30T12:57:05.466Z] [functions] Functions Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-07-30T12:57:05.504Z] defaultcredentials: writing to file /Users/pkaveripaku/.config/firebase/kaveripakupreetham_gmail_com_application_default_credentials.json
+[debug] [2025-07-30T12:57:05.505Z] DEBUG: Setting GAC to /Users/pkaveripaku/.config/firebase/kaveripakupreetham_gmail_com_application_default_credentials.json
+[debug] [2025-07-30T12:57:05.505Z] Checked if tokens are valid: true, expires at: 1753881316434
+[debug] [2025-07-30T12:57:05.505Z] Checked if tokens are valid: true, expires at: 1753881316434
+[debug] [2025-07-30T12:57:05.505Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/crickmate-70bd7/adminSdkConfig [none]
+[debug] [2025-07-30T12:57:05.745Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/crickmate-70bd7/adminSdkConfig 200
+[debug] [2025-07-30T12:57:05.746Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/crickmate-70bd7/adminSdkConfig {"projectId":"crickmate-70bd7","storageBucket":"crickmate-70bd7.firebasestorage.app"}
+[debug] [2025-07-30T12:57:05.759Z] [functions] Watching "/Users/pkaveripaku/CrickMate/functions" for Cloud Functions...
+[debug] [2025-07-30T12:57:05.762Z] Validating nodejs source
+[debug] [2025-07-30T12:57:06.408Z] > [functions] package.json contents: {
+  "name": "functions",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "firebase-admin": "^13.4.0",
+    "firebase-functions": "^6.4.0"
+  }
+}
+[debug] [2025-07-30T12:57:06.409Z] Building nodejs source
+[debug] [2025-07-30T12:57:06.409Z] Failed to find version of module node: reached end of search path /Users/pkaveripaku/CrickMate/functions/node_modules
+[warn] ⚠  functions: Your requested "node" version "20" doesn't match your global version "22". Using node@22 from host. 
+[debug] [2025-07-30T12:57:06.411Z] Could not find functions.yaml. Must use http discovery
+[debug] [2025-07-30T12:57:06.414Z] Found firebase-functions binary at '/Users/pkaveripaku/CrickMate/functions/node_modules/.bin/firebase-functions'
+[info] Serving at port 8700
+
+[debug] [2025-07-30T12:57:06.741Z] Got response from /__/functions.yaml {"endpoints":{"sendHourlyNotifications":{"availableMemoryMb":null,"timeoutSeconds":null,"minInstances":null,"maxInstances":null,"ingressSettings":null,"concurrency":null,"serviceAccountEmail":null,"vpc":null,"platform":"gcfv2","labels":{},"scheduleTrigger":{"schedule":"every 60 minutes","retryConfig":{"retryCount":null,"maxDoublings":null,"maxRetrySeconds":null,"minBackoffSeconds":null,"maxBackoffSeconds":null},"timeZone":null},"entryPoint":"sendHourlyNotifications"}},"specVersion":"v1alpha1","requiredAPIs":[{"api":"cloudscheduler.googleapis.com","reason":"Needed for scheduled functions."}],"extensions":{}}
+[debug] [2025-07-30T12:57:10.770Z] [functions] Loaded functions definitions from source: sendHourlyNotifications.
+[debug] [2025-07-30T12:57:10.772Z] [functions[us-central1-sendHourlyNotifications]] function ignored because the pubsub emulator does not exist or is not running.
+[info] i  functions: Loaded functions: sendHourlyNotifications 
+[warn] ⚠  functions: The following emulators are not running, calls to these services will affect production: firestore, database, pubsub, storage, eventarc, tasks 
+[debug] [2025-07-30T12:57:21.768Z] shell:sendHourlyNotifications: trigger={"entryPoint":"sendHourlyNotifications","platform":"gcfv2","region":"us-central1","name":"sendHourlyNotifications","id":"us-central1-sendHourlyNotifications","codebase":"default","availableMemoryMb":256,"labels":{"EVENTARC_CLOUD_EVENT_SOURCE":"run-emulated.googleapis.com/projects/crickmate-70bd7/locations/us-central1/services/sendHourlyNotifications"},"timeoutSeconds":60,"secretEnvironmentVariables":[],"eventTrigger":{"eventType":"pubsub","resource":""},"schedule":{"schedule":"every 60 minutes","timeZone":null,"retryConfig":{"maxBackoffSeconds":null,"minBackoffSeconds":null,"maxRetrySeconds":null,"retryCount":null,"maxDoublings":null}}}
+[debug] [2025-07-30T12:57:21.769Z] shell:sendHourlyNotifications: opts={}, data={}
+[debug] [2025-07-30T12:57:21.777Z] DEBUG: [worker-pool] addWorker(us-central1-sendHourlyNotifications)
+[debug] [2025-07-30T12:57:21.778Z] DEBUG: [worker-pool] Adding worker with key us-central1-sendHourlyNotifications, total=1
+[debug] [2025-07-30T12:57:22.307Z] DEBUG: [runtime-status] [64071] Resolved module firebase-admin {"declared":true,"installed":true,"version":"13.4.0","resolution":"/Users/pkaveripaku/CrickMate/functions/node_modules/firebase-admin/lib/index.js"}
+[debug] [2025-07-30T12:57:22.307Z] DEBUG: [runtime-status] [64071] Resolved module firebase-functions {"declared":true,"installed":true,"version":"6.4.0","resolution":"/Users/pkaveripaku/CrickMate/functions/node_modules/firebase-functions/lib/v2/index.js"}
+[debug] [2025-07-30T12:57:22.307Z] DEBUG: [runtime-status] [64071] Outgoing network have been stubbed. [{"name":"http","status":"mocked"},{"name":"http","status":"mocked"},{"name":"https","status":"mocked"},{"name":"https","status":"mocked"},{"name":"net","status":"mocked"}]
+[debug] [2025-07-30T12:57:22.307Z] DEBUG: [runtime-status] [64071] Resolved module firebase-functions {"declared":true,"installed":true,"version":"6.4.0","resolution":"/Users/pkaveripaku/CrickMate/functions/node_modules/firebase-functions/lib/v2/index.js"}
+[debug] [2025-07-30T12:57:22.500Z] DEBUG: [runtime-status] [64071] Checked functions.config() {"config":{}}
+[debug] [2025-07-30T12:57:22.500Z] DEBUG: [runtime-status] [64071] firebase-functions has been stubbed. {"functionsResolution":{"declared":true,"installed":true,"version":"6.4.0","resolution":"/Users/pkaveripaku/CrickMate/functions/node_modules/firebase-functions/lib/v2/index.js"}}
+[debug] [2025-07-30T12:57:22.500Z] DEBUG: [runtime-status] [64071] Resolved module firebase-functions {"declared":true,"installed":true,"version":"6.4.0","resolution":"/Users/pkaveripaku/CrickMate/functions/node_modules/firebase-functions/lib/v2/index.js"}
+[debug] [2025-07-30T12:57:22.502Z] DEBUG: [runtime-status] [64071] Resolved module firebase-admin {"declared":true,"installed":true,"version":"13.4.0","resolution":"/Users/pkaveripaku/CrickMate/functions/node_modules/firebase-admin/lib/index.js"}
+[debug] [2025-07-30T12:57:22.503Z] DEBUG: [runtime-status] [64071] Resolved module firebase-functions {"declared":true,"installed":true,"version":"6.4.0","resolution":"/Users/pkaveripaku/CrickMate/functions/node_modules/firebase-functions/lib/v2/index.js"}
+[debug] [2025-07-30T12:57:22.503Z] DEBUG: [runtime-status] [64071] firebase-admin has been stubbed. {"adminResolution":{"declared":true,"installed":true,"version":"13.4.0","resolution":"/Users/pkaveripaku/CrickMate/functions/node_modules/firebase-admin/lib/index.js"}}
+[debug] [2025-07-30T12:57:22.524Z] DEBUG: [runtime-status] [64071] initializeApp(DEFAULT) {"storageBucket":"crickmate-70bd7.firebasestorage.app","projectId":"crickmate-70bd7"}
+[warn] ⚠  functions: The Cloud Firestore emulator is not running, so calls to Firestore will affect production. {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-sendHourlyNotifications"},"extension":{},"message":"The Cloud Firestore emulator is not running, so calls to Firestore will affect production."}}
+[debug] [2025-07-30T12:57:22.527Z] DEBUG: [runtime-status] [64071] Functions runtime initialized. {"cwd":"/Users/pkaveripaku/CrickMate/functions","node_version":"22.16.0"}
+[debug] [2025-07-30T12:57:22.527Z] DEBUG: [runtime-status] [64071] Listening to port: /var/folders/bm/53pxc0zd4cq06w718vry06880000gq/T/fire_emu_70bd8e99b8647adc.sock
+[debug] [2025-07-30T12:57:22.592Z] DEBUG: [worker-us-central1-sendHourlyNotifications-e1ca36ec-56e0-40ab-9543-4997f5466d31]: IDLE
+[warn] ⚠  Google API requested!
+   - URL: "https://oauth2.googleapis.com/token"
+   - Be careful, this may be a production service. {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-sendHourlyNotifications"},"extension":{},"message":"Google API requested!\n   - URL: \"https://oauth2.googleapis.com/token\"\n   - Be careful, this may be a production service."}}
+[info] >  ✅ Sent to yS881nwCAdS88NJZHRddjaCNoj93 for ESS vs WAR {"user":"✅ Sent to yS881nwCAdS88NJZHRddjaCNoj93 for ESS vs WAR","metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-sendHourlyNotifications"},"extension":{},"message":"\u001b[90m> \u001b[39m ✅ Sent to yS881nwCAdS88NJZHRddjaCNoj93 for ESS vs WAR"}}
+[info] >  ✅ Sent to yS881nwCAdS88NJZHRddjaCNoj93 for BCC vs NYC {"user":"✅ Sent to yS881nwCAdS88NJZHRddjaCNoj93 for BCC vs NYC","metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-sendHourlyNotifications"},"extension":{},"message":"\u001b[90m> \u001b[39m ✅ Sent to yS881nwCAdS88NJZHRddjaCNoj93 for BCC vs NYC"}}
+[debug] [2025-07-30T12:58:04.134Z] shell:sendHourlyNotifications: trigger={"entryPoint":"sendHourlyNotifications","platform":"gcfv2","region":"us-central1","name":"sendHourlyNotifications","id":"us-central1-sendHourlyNotifications","codebase":"default","availableMemoryMb":256,"labels":{"EVENTARC_CLOUD_EVENT_SOURCE":"run-emulated.googleapis.com/projects/crickmate-70bd7/locations/us-central1/services/sendHourlyNotifications"},"timeoutSeconds":60,"secretEnvironmentVariables":[],"eventTrigger":{"eventType":"pubsub","resource":""},"schedule":{"schedule":"every 60 minutes","timeZone":null,"retryConfig":{"maxBackoffSeconds":null,"minBackoffSeconds":null,"maxRetrySeconds":null,"retryCount":null,"maxDoublings":null}}}
+[debug] [2025-07-30T12:58:04.144Z] shell:sendHourlyNotifications: opts={}, data={}
+[info] >  ✅ Sent to yS881nwCAdS88NJZHRddjaCNoj93 for ESS vs WAR {"user":"✅ Sent to yS881nwCAdS88NJZHRddjaCNoj93 for ESS vs WAR","metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-sendHourlyNotifications"},"extension":{},"message":"\u001b[90m> \u001b[39m ✅ Sent to yS881nwCAdS88NJZHRddjaCNoj93 for ESS vs WAR"}}
+[info] >  ✅ Sent to yS881nwCAdS88NJZHRddjaCNoj93 for BCC vs NYC {"user":"✅ Sent to yS881nwCAdS88NJZHRddjaCNoj93 for BCC vs NYC","metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-sendHourlyNotifications"},"extension":{},"message":"\u001b[90m> \u001b[39m ✅ Sent to yS881nwCAdS88NJZHRddjaCNoj93 for BCC vs NYC"}}
+[debug] [2025-07-30T13:53:23.484Z] DEBUG: File /Users/pkaveripaku/CrickMate/functions/index.js changed, reloading triggers
+[debug] [2025-07-30T13:53:24.529Z] Validating nodejs source
+[debug] [2025-07-30T13:53:25.645Z] > [functions] package.json contents: {
+  "name": "functions",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "firebase-admin": "^13.4.0",
+    "firebase-functions": "^6.4.0"
+  }
+}
+[debug] [2025-07-30T13:53:25.647Z] Building nodejs source
+[debug] [2025-07-30T13:53:25.647Z] Failed to find version of module node: reached end of search path /Users/pkaveripaku/CrickMate/functions/node_modules
+[warn] ⚠  functions: Your requested "node" version "20" doesn't match your global version "22". Using node@22 from host. 
+[debug] [2025-07-30T13:53:25.654Z] Could not find functions.yaml. Must use http discovery
+[debug] [2025-07-30T13:53:25.660Z] Found firebase-functions binary at '/Users/pkaveripaku/CrickMate/functions/node_modules/.bin/firebase-functions'
+[info] Serving at port 8240
+
+[debug] [2025-07-30T13:53:25.938Z] Got response from /__/functions.yaml {"endpoints":{"sendHourlyNotifications":{"availableMemoryMb":null,"timeoutSeconds":null,"minInstances":null,"maxInstances":null,"ingressSettings":null,"concurrency":null,"serviceAccountEmail":null,"vpc":null,"platform":"gcfv2","labels":{},"scheduleTrigger":{"schedule":"every 60 minutes","retryConfig":{"retryCount":null,"maxDoublings":null,"maxRetrySeconds":null,"minBackoffSeconds":null,"maxBackoffSeconds":null},"timeZone":null},"entryPoint":"sendHourlyNotifications"}},"specVersion":"v1alpha1","requiredAPIs":[{"api":"cloudscheduler.googleapis.com","reason":"Needed for scheduled functions."}],"extensions":{}}
+[debug] [2025-07-30T13:53:29.960Z] [functions] Loaded functions definitions from source: sendHourlyNotifications.
+[debug] [2025-07-30T13:53:29.960Z] DEBUG: [worker-pool] Shutting down IDLE worker (us-central1-sendHourlyNotifications)
+[debug] [2025-07-30T13:53:29.960Z] DEBUG: [worker-us-central1-sendHourlyNotifications-e1ca36ec-56e0-40ab-9543-4997f5466d31]: FINISHING
+[debug] [2025-07-30T13:53:29.965Z] DEBUG: [worker-us-central1-sendHourlyNotifications-e1ca36ec-56e0-40ab-9543-4997f5466d31]: exited
+[debug] [2025-07-30T13:53:29.965Z] DEBUG: [worker-us-central1-sendHourlyNotifications-e1ca36ec-56e0-40ab-9543-4997f5466d31]: FINISHED
+[debug] [2025-07-31T12:18:32.348Z] shell:sendHourlyNotifications: trigger={"entryPoint":"sendHourlyNotifications","platform":"gcfv2","region":"us-central1","name":"sendHourlyNotifications","id":"us-central1-sendHourlyNotifications","codebase":"default","availableMemoryMb":256,"labels":{"EVENTARC_CLOUD_EVENT_SOURCE":"run-emulated.googleapis.com/projects/crickmate-70bd7/locations/us-central1/services/sendHourlyNotifications"},"timeoutSeconds":60,"secretEnvironmentVariables":[],"eventTrigger":{"eventType":"pubsub","resource":""},"schedule":{"schedule":"every 60 minutes","timeZone":null,"retryConfig":{"maxBackoffSeconds":null,"minBackoffSeconds":null,"maxRetrySeconds":null,"retryCount":null,"maxDoublings":null}}}
+[debug] [2025-07-31T12:18:32.357Z] shell:sendHourlyNotifications: opts={}, data={}
+[debug] [2025-07-31T12:18:32.374Z] DEBUG: [worker-pool] Cleaned up workers for us-central1-sendHourlyNotifications: 1 --> 0
+[debug] [2025-07-31T12:18:32.424Z] DEBUG: [worker-pool] addWorker(us-central1-sendHourlyNotifications)
+[debug] [2025-07-31T12:18:32.424Z] DEBUG: [worker-pool] Adding worker with key us-central1-sendHourlyNotifications, total=1
+[debug] [2025-07-31T12:18:33.292Z] DEBUG: [runtime-status] [80329] Resolved module firebase-admin {"declared":true,"installed":true,"version":"13.4.0","resolution":"/Users/pkaveripaku/CrickMate/functions/node_modules/firebase-admin/lib/index.js"}
+[debug] [2025-07-31T12:18:33.293Z] DEBUG: [runtime-status] [80329] Resolved module firebase-functions {"declared":true,"installed":true,"version":"6.4.0","resolution":"/Users/pkaveripaku/CrickMate/functions/node_modules/firebase-functions/lib/v2/index.js"}
+[debug] [2025-07-31T12:18:33.294Z] DEBUG: [runtime-status] [80329] Outgoing network have been stubbed. [{"name":"http","status":"mocked"},{"name":"http","status":"mocked"},{"name":"https","status":"mocked"},{"name":"https","status":"mocked"},{"name":"net","status":"mocked"}]
+[debug] [2025-07-31T12:18:33.294Z] DEBUG: [runtime-status] [80329] Resolved module firebase-functions {"declared":true,"installed":true,"version":"6.4.0","resolution":"/Users/pkaveripaku/CrickMate/functions/node_modules/firebase-functions/lib/v2/index.js"}
+[debug] [2025-07-31T12:18:33.573Z] DEBUG: [runtime-status] [80329] Checked functions.config() {"config":{}}
+[debug] [2025-07-31T12:18:33.573Z] DEBUG: [runtime-status] [80329] firebase-functions has been stubbed. {"functionsResolution":{"declared":true,"installed":true,"version":"6.4.0","resolution":"/Users/pkaveripaku/CrickMate/functions/node_modules/firebase-functions/lib/v2/index.js"}}
+[debug] [2025-07-31T12:18:33.574Z] DEBUG: [runtime-status] [80329] Resolved module firebase-functions {"declared":true,"installed":true,"version":"6.4.0","resolution":"/Users/pkaveripaku/CrickMate/functions/node_modules/firebase-functions/lib/v2/index.js"}
+[debug] [2025-07-31T12:18:33.575Z] DEBUG: [runtime-status] [80329] Resolved module firebase-admin {"declared":true,"installed":true,"version":"13.4.0","resolution":"/Users/pkaveripaku/CrickMate/functions/node_modules/firebase-admin/lib/index.js"}
+[debug] [2025-07-31T12:18:33.576Z] DEBUG: [runtime-status] [80329] Resolved module firebase-functions {"declared":true,"installed":true,"version":"6.4.0","resolution":"/Users/pkaveripaku/CrickMate/functions/node_modules/firebase-functions/lib/v2/index.js"}
+[debug] [2025-07-31T12:18:33.576Z] DEBUG: [runtime-status] [80329] firebase-admin has been stubbed. {"adminResolution":{"declared":true,"installed":true,"version":"13.4.0","resolution":"/Users/pkaveripaku/CrickMate/functions/node_modules/firebase-admin/lib/index.js"}}
+[debug] [2025-07-31T12:18:33.604Z] DEBUG: [runtime-status] [80329] initializeApp(DEFAULT) {"storageBucket":"crickmate-70bd7.firebasestorage.app","projectId":"crickmate-70bd7"}
+[debug] [2025-07-31T12:18:33.607Z] DEBUG: [runtime-status] [80329] Functions runtime initialized. {"cwd":"/Users/pkaveripaku/CrickMate/functions","node_version":"22.16.0"}
+[debug] [2025-07-31T12:18:33.608Z] DEBUG: [runtime-status] [80329] Listening to port: /var/folders/bm/53pxc0zd4cq06w718vry06880000gq/T/fire_emu_2d4a08dbb66e4e0c.sock
+[debug] [2025-07-31T12:18:33.652Z] DEBUG: [worker-us-central1-sendHourlyNotifications-2a528946-ada8-47e7-9a9d-28d34ac88fc9]: IDLE
+[warn] ⚠  Google API requested!
+   - URL: "https://oauth2.googleapis.com/token"
+   - Be careful, this may be a production service. {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-sendHourlyNotifications"},"extension":{},"message":"Google API requested!\n   - URL: \"https://oauth2.googleapis.com/token\"\n   - Be careful, this may be a production service."}}
+[info] >   Error fetching match info: 83781 Request failed with status code 429 {"user":" Error fetching match info: 83781 Request failed with status code 429","metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-sendHourlyNotifications"},"extension":{},"message":"\u001b[90m> \u001b[39m  Error fetching match info: 83781 Request failed with status code 429"}}
+[info] >   Error fetching match info: 88976 Request failed with status code 429 {"user":" Error fetching match info: 88976 Request failed with status code 429","metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-sendHourlyNotifications"},"extension":{},"message":"\u001b[90m> \u001b[39m  Error fetching match info: 88976 Request failed with status code 429"}}
