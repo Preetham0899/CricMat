@@ -4,8 +4,6 @@ import MatchListScreen from '../src/screens/MatchScreen';
 import { Provider } from 'react-redux';
 import configureStore from 'redux-mock-store';
 import createSagaMiddleware from 'redux-saga';
-import { NavigationContainer } from '@react-navigation/native';
-import * as reactRedux from 'react-redux';
 
 // Mock Navigation
 const mockNavigate = jest.fn();
